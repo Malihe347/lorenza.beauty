@@ -6,7 +6,7 @@ function Hero() {
           <Header />
           <div className="hero-body wrap">
             <div className="hero-text">
-              <h2 id="hero-title">زیبایی یعنی خودت باشی,در هر سن و هر فصل از زندگی.</h2>
+              <h2 id="hero-title"><span className="hero-line">زیبایی یعنی خودت باشی,</span><span className="hero-line">در هر سن و هر فصل از زندگی.</span></h2>
               <a className="button light" href="/booking">رزرو نوبت</a>
             </div>
             <img className="hero-img" src="/images/hero01.png" width="500" height="600" fetchPriority="high" alt="تصویرسازی از بانویی با موهای بلند" />

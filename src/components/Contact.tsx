@@ -4,7 +4,7 @@ function Contact() {
   return (
         <section id="contact" className="contact" aria-labelledby="contact-title">
           <div className="contact-text">
-            <h2 id="contact-title">وقت خود را رزرو کنید</h2>
+            <h3 id="contact-title">وقت خود را رزرو کنید</h3>
             <p>برای هماهنگی، درخواست نوبت خود را ثبت کنید.</p>
             <address><ContactLinks detailed /></address>
             <a className="button light" href="/booking">رزرو نوبت</a>

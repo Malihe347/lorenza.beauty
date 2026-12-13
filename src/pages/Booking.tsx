@@ -9,7 +9,7 @@ function Booking() {
       <RequestForm kind="booking" submit="ثبت درخواست نوبت" success="درخواست شما به سالن رسید. برای تأیید نوبت با شما تماس می‌گیریم.">
         {(errors) => (
           <>
-            <Field name="date" label="تاریخ (میلادی)" type="date" error={errors.date} />
+            <Field name="date" label="تاریخ " type="date" error={errors.date} />
             <Field name="time" label="ساعت (۰۹:۰۰ تا ۱۹:۵۹)" type="time" error={errors.time} />
             <Field name="service" label="خدمت" error={errors.service}>
               <option value="" disabled>انتخاب کنید</option>
