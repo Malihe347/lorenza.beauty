@@ -1,0 +1,108 @@
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/sigmasoft-font@2.7.0/iransans/woff2/IRANSansWeb_UltraLight.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/sigmasoft-font@2.7.0/iransans/woff2/IRANSansWeb_Light.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/sigmasoft-font@2.7.0/iransans/woff2/IRANSansWeb.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/sigmasoft-font@2.7.0/iransans/woff2/IRANSansWeb_Medium.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/sigmasoft-font@2.7.0/iransans/woff2/IRANSansWeb_Bold.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/sigmasoft-font@2.7.0/iransans/woff2/IRANSansWeb_Black.woff2') format('woff2');
+}
+
+:root {
+  --gold: #ab935f;
+  --cream: #f0ebe1;
+  --dark: #2b2e33;
+  --display: 'IRANSans', Tahoma, sans-serif;
+
+  font: 1rem/1.8 'IRANSans', Tahoma, sans-serif;
+  color: var(--dark);
+  background: var(--cream);
+  color-scheme: light;
+}
+
+html,
+body,
+button,
+input,
+select,
+textarea,
+optgroup {
+  font-family: 'IRANSans', Tahoma, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0 0 0.5em;
+  text-wrap: balance;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
